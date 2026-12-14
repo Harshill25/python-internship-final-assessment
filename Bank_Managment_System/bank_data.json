@@ -1,0 +1,8 @@
+{
+    "name": "harshil",
+    "account_number": "1234567890",
+    "balance": 10000.0,
+    "transactions": [
+        "Deposited: Rs. 10000.0"
+    ]
+}

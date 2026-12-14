@@ -1,0 +1,7 @@
+
+===== SHOPPING CART =====
+Laptop | Price: 50000 | Quantity: 1 | Subtotal: 50000
+
+Grand Total: Rs. 50000
+Thank you for shopping!
+
